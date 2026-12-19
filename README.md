@@ -34,6 +34,16 @@ formats, so a memory saved in one is available in the other. In separate mode,
 OpenCode uses its own `~/.config/opencode/claude-memory/` root and leaves Claude
 Code's `~/.claude` memory, settings, and auto-memory toggle untouched.
 
+## Install from OpenPlugins
+
+Install the OpenPlugins Marketplace plugin in OpenCode Desktop:
+
+```sh
+opencode plugin add github:openplugins-io/opencode-marketplace
+```
+
+Then open **Settings → Marketplace** and install **Claude Memory** from the seeded `openplugins-io/marketplace` source. You can also use the local plugin directory directly with the steps below.
+
 ## Install
 
 Add the plugin directory to the global `plugins` array in
