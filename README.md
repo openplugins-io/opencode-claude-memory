@@ -42,11 +42,17 @@ Install the OpenPlugins Marketplace plugin in OpenCode Desktop:
 opencode plugin add github:openplugins-io/opencode-marketplace
 ```
 
-Then open **Settings → Marketplace** and install **Claude Memory** from the seeded `openplugins-io/marketplace` source. You can also use the local plugin directory directly with the steps below.
+Then open **Settings → Marketplace** and install **Claude Memory** from the seeded `openplugins-io/marketplace` source. You can also install directly from GitHub or use the local plugin directory with the steps below.
 
 ## Install
 
-Add the plugin directory to the global `plugins` array in
+Install directly from GitHub with OpenCode's plugin installer:
+
+```sh
+opencode plugin add github:openplugins-io/opencode-claude-memory
+```
+
+Or add the local plugin directory to the global `plugins` array in
 `~/.config/opencode/opencode.jsonc`:
 
 ```jsonc
