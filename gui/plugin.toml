@@ -1,0 +1,8 @@
+#:schema ../node_modules/@opencode/plugin/gui-experimental/plugin.schema.json
+id = "claude-memory"
+name = "Claude Memory"
+version = "1.3.0"
+contract = "1.22"
+description = "Claude Code-compatible memory for OpenCode: CLAUDE.md, rules, imports, auto memory, and Settings > Memory"
+entry = "init.js"
+capabilities = ["server-write", "process"]
